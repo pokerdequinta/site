@@ -361,6 +361,10 @@
       gap: 24px;
     }
 
+    .highlight-grid-3 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
     .highlight-card {
       position: relative;
       display: flex;
@@ -509,6 +513,103 @@
       height: 100%;
       object-fit: contain;
       transition: opacity 0.25s ease;
+    }
+
+    /* Grade de vencedores da roleta (12ª etapa) */
+    .roleta-winners-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      width: 100%;
+      max-width: 220px;
+    }
+
+    .roleta-winner-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .roleta-winner-img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border: 3px solid var(--dourado);
+      border-radius: 12px;
+      background: var(--verde-medio);
+      box-shadow: 0 5px 12px rgba(0, 0, 0, 0.4);
+    }
+
+    .roleta-winner-name {
+      color: var(--dourado-claro);
+      font-family: "Anton", sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.5px;
+      text-align: center;
+    }
+
+    /* Seção do campeão da temporada 2026 */
+    .season-champion-section {
+      margin-bottom: 55px;
+    }
+
+    .season-champion-card {
+      padding: 35px 30px;
+      border: 3px solid var(--dourado);
+      border-radius: 20px;
+      background: linear-gradient(
+        135deg,
+        var(--verde-claro),
+        var(--verde-escuro)
+      );
+      box-shadow: 0 15px 45px rgba(212, 161, 33, 0.25);
+      text-align: center;
+    }
+
+    .season-champion-photo {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border: 5px solid var(--dourado);
+      border-radius: 50%;
+      margin: 0 auto 18px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .season-champion-name {
+      color: var(--dourado-claro);
+      font-family: "Anton", sans-serif;
+      font-size: 1.8rem;
+      letter-spacing: 2px;
+      margin-bottom: 22px;
+    }
+
+    .season-text {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: left;
+      line-height: 1.7;
+      font-size: 1.05rem;
+      color: var(--branco);
+    }
+
+    .season-text p {
+      margin-bottom: 14px;
+    }
+
+    .season-text .season-ranking {
+      list-style: none;
+      margin: 12px 0 18px;
+      padding: 0;
+    }
+
+    .season-text .season-ranking li {
+      margin-bottom: 8px;
+    }
+
+    .season-text strong {
+      color: var(--dourado-claro);
     }
 
     .footer {
@@ -667,6 +768,10 @@
       .highlight-grid {
         grid-template-columns: repeat(2, 1fr);
       }
+
+      .highlight-grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+      }
     }
 
     @media (max-width: 700px) {
@@ -679,6 +784,10 @@
       }
 
       .highlight-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .highlight-grid-3 {
         grid-template-columns: 1fr;
       }
 
@@ -716,6 +825,19 @@
       .hamburger-button {
         width: 37px;
         height: 37px;
+      }
+
+      .season-champion-card {
+        padding: 25px 16px;
+      }
+
+      .season-champion-photo {
+        width: 140px;
+        height: 140px;
+      }
+
+      .season-text {
+        font-size: 0.98rem;
       }
     }
 
@@ -772,17 +894,76 @@
 
   <main class="main-container">
 
+    <!-- CAMPEÃO DA TEMPORADA 2026 -->
+    <section class="season-champion-section">
+      <h2 class="section-title">CAMPEÃO DA TEMPORADA 2026</h2>
+
+      <div class="season-champion-card">
+        <img
+          src="https://github.com/pokerdequinta/fotos/blob/main/sergiocampeao4etapa.jpg?raw=true"
+          alt="Sergio, campeão da temporada 2026"
+          class="season-champion-photo"
+        >
+
+        <h3 class="season-champion-name">Sergio</h3>
+
+        <div class="season-text">
+          <p>
+            A organização do Poker de Quinta agradece sinceramente a todos que
+            participaram das 12 etapas deste ano! Foi um enorme prazer
+            compartilhar tantas noites de emoção, disputas acirradas, risadas e
+            mãos que ficarão na memória.
+          </p>
+
+          <p>
+            Parabéns a todos que fizeram parte dessa jornada, com um
+            reconhecimento especial aos destaques do nosso ranking anual:
+          </p>
+
+          <p><strong>🏆 Premiação do ranking</strong></p>
+          <ul class="season-ranking">
+            <li>🥇 1º lugar — Sergio: R$ 600,00</li>
+            <li>🥈 2º lugar — Gaspar: R$ 450,00</li>
+            <li>🥉 3º lugar — Cleverson: R$ 360,00</li>
+            <li>🏅 4º lugar — Robson: R$ 270,00</li>
+            <li>🏅 5º lugar — Loreto: R$ 180,00</li>
+          </ul>
+
+          <p><strong>💥 Prêmio especial — Matador de KO</strong></p>
+          <p>♠️ Sergio — R$ 200,00</p>
+
+          <p>
+            Parabéns ao Sergio, que conquistou o primeiro lugar no ranking e
+            também levou o prêmio de Matador de KO! Uma temporada memorável! 👏
+          </p>
+
+          <p>
+            E a comemoração ainda não acabou! Nossa próxima etapa será especial,
+            no dia 10/12, reunindo os 20 melhores jogadores do ano para celebrar
+            essa grande temporada — com uma janta especial preparada pelo Bruxo.
+            Vai ser uma noite para fechar o ano com chave de ouro! ♠️🍽️
+          </p>
+
+          <p>
+            Obrigado a todos pela parceria, participação e por manterem vivo o
+            espírito do nosso Poker de Quinta. Até lá!
+          </p>
+        </div>
+      </div>
+    </section>
+
     <!-- PRÓXIMA ETAPA -->
     <section>
       <h2 class="section-title">PRÓXIMA ETAPA</h2>
 
       <div class="next-stage-card">
-        <div class="stage-top-badge">12ª ETAPA</div>
+        <div class="stage-top-badge">ETAPA ESPECIAL</div>
 
-        <h3 class="menu-title">26/11</h3>
+        <h3 class="menu-title">10/12</h3>
 
         <p class="menu-description">
-          Prepare-se para mais uma noite de resenha e Baralhada!
+          Etapa especial com os 20 melhores jogadores do ano — janta especial
+          preparada pelo Bruxo.
         </p>
 
         <div class="stage-info">
@@ -793,7 +974,7 @@
             <div class="info-content">
               <span class="info-label">DATA</span>
               <span class="info-value info-date">
-                26 de Novembro
+                10 de Dezembro
               </span>
             </div>
           </div>
@@ -810,45 +991,23 @@
           </div>
 
           <div class="info-item">
-            <span class="icon">💰</span>
+            <span class="icon">🏆</span>
 
             <div class="info-content">
-              <span class="info-label">BUY-IN</span>
+              <span class="info-label">CLASSIFICAÇÃO</span>
               <span class="info-value info-buyin">
-                R$ 100,00
+                Top 20 do ranking
               </span>
             </div>
           </div>
 
           <div class="info-item">
-            <span class="icon">🔄</span>
+            <span class="icon">🍽️</span>
 
             <div class="info-content">
-              <span class="info-label">REBUY SIMPLES</span>
-              <span class="info-value info-rebuy">
-                R$ 30,00
-              </span>
-            </div>
-          </div>
-
-          <div class="info-item">
-            <span class="icon">🔄🔄</span>
-
-            <div class="info-content">
-              <span class="info-label">REBUY DUPLO</span>
-              <span class="info-value info-rebuy">
-                R$ 60,00
-              </span>
-            </div>
-          </div>
-
-          <div class="info-item">
-            <span class="icon">➕</span>
-
-            <div class="info-content">
-              <span class="info-label">ADDON</span>
+              <span class="info-label">JANTA ESPECIAL</span>
               <span class="info-value info-addon">
-                R$ 50,00
+                Preparada pelo Bruxo
               </span>
             </div>
           </div>
@@ -860,7 +1019,7 @@
             href="https://pokerdequinta.github.io/confirma/"
             class="registration-button"
           >
-            FAZER INSCRIÇÃO
+            CONFIRMAR PRESENÇA
           </a>
         </div>
       </div>
@@ -882,6 +1041,7 @@
         <button class="stage-menu-btn" data-stage="9">9ª ETAPA</button>
         <button class="stage-menu-btn" data-stage="10">10ª ETAPA</button>
         <button class="stage-menu-btn" data-stage="11">11ª ETAPA</button>
+        <button class="stage-menu-btn" data-stage="12">12ª ETAPA</button>
       </div>
 
       <!-- ETAPA 1 -->
@@ -2226,6 +2386,136 @@
 
         </div>
       </section>
+
+      <!-- ETAPA 12 -->
+      <section id="stage12" class="highlights-section">
+        <h2 class="highlights-title">
+          PRINCIPAIS DESTAQUES DA 12ª ETAPA
+        </h2>
+
+        <div class="highlight-grid highlight-grid-3">
+
+          <!-- CAMPEÃO DA 12ª ETAPA -->
+          <article class="highlight-card">
+            <div class="etapa-faixa">
+              <div class="etapa-faixa-text">12ª ETAPA</div>
+            </div>
+
+            <h3 class="highlight-title">CAMPEÃO</h3>
+
+            <div class="highlight-content">
+              <span class="highlight-icon">👑</span>
+
+              <div class="highlight-photo-container">
+                <img
+                  src="https://github.com/pokerdequinta/fotos/blob/main/robertocampeao12etapa.jpg?raw=true"
+                  alt="Foto do campeão Roberto"
+                  class="highlight-photo"
+                >
+              </div>
+
+              <div class="highlight-name">Roberto</div>
+
+              <div class="highlight-detail">
+                Vencedor da 12ª Etapa
+              </div>
+
+              <div class="highlight-detail">
+                32 Pontos
+              </div>
+            </div>
+          </article>
+
+          <!-- MATADOR DE KO DA 12ª ETAPA -->
+          <article class="highlight-card">
+            <div class="etapa-faixa">
+              <div class="etapa-faixa-text">12ª ETAPA</div>
+            </div>
+
+            <h3 class="highlight-title">MATADOR DE KO</h3>
+
+            <div class="highlight-content">
+              <span class="highlight-icon">💥</span>
+
+              <div class="highlight-photo-container">
+                <img
+                  src="https://github.com/pokerdequinta/fotos/blob/main/robertocampeao12etapa.jpg?raw=true"
+                  alt="Roberto, matador de KO"
+                  class="highlight-photo"
+                >
+              </div>
+
+              <div class="highlight-name">Roberto</div>
+
+              <div class="highlight-detail">
+                5 eliminações
+              </div>
+            </div>
+          </article>
+
+          <!-- ROLETA DA SORTE DA 12ª ETAPA -->
+          <article class="highlight-card">
+            <div class="etapa-faixa">
+              <div class="etapa-faixa-text">12ª ETAPA</div>
+            </div>
+
+            <h3 class="highlight-title">ROLETA DA SORTE</h3>
+
+            <div class="highlight-content">
+              <span class="highlight-icon">🎡</span>
+
+              <div class="highlight-photo-container">
+                <div class="roleta-winners-grid">
+                  <div class="roleta-winner-item">
+                    <img
+                      src="https://github.com/pokerdequinta/fotos/blob/main/roleta12etapalinhares.jpg?raw=true"
+                      alt="Linhares"
+                      class="roleta-winner-img"
+                    >
+                    <span class="roleta-winner-name">Linhares</span>
+                  </div>
+
+                  <div class="roleta-winner-item">
+                    <img
+                      src="https://github.com/pokerdequinta/fotos/blob/main/roleta12etapamatoso.jpg?raw=true"
+                      alt="Matoso"
+                      class="roleta-winner-img"
+                    >
+                    <span class="roleta-winner-name">Matoso</span>
+                  </div>
+
+                  <div class="roleta-winner-item">
+                    <img
+                      src="https://github.com/pokerdequinta/fotos/blob/main/roleta12etapamichel.jpg?raw=true"
+                      alt="Michel"
+                      class="roleta-winner-img"
+                    >
+                    <span class="roleta-winner-name">Michel</span>
+                  </div>
+
+                  <div class="roleta-winner-item">
+                    <img
+                      src="https://github.com/pokerdequinta/fotos/blob/main/gasparroleta4etapa.jpg?raw=true"
+                      alt="Gaspar"
+                      class="roleta-winner-img"
+                    >
+                    <span class="roleta-winner-name">Gaspar</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="highlight-name">
+                Linhares, Matoso, Michel e Gaspar
+              </div>
+
+              <div class="highlight-detail">
+                Ganhadores da Roleta da Sorte
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
     </section>
   </main>
 
@@ -2443,9 +2733,9 @@
     });
 
     /*
-     * A 11ª etapa é exibida automaticamente ao abrir a página.
+     * A 12ª etapa é exibida automaticamente ao abrir a página.
      */
-    showStage(11);
+    showStage(12);
 
     /*
      * Registro opcional do Service Worker da PWA.
