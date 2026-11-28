@@ -568,14 +568,16 @@
     }
 
     .season-champion-photo {
-      width: 180px;
-      height: 180px;
-      object-fit: cover;
-      border: 5px solid var(--dourado);
-      border-radius: 50%;
-      margin: 0 auto 18px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-    }
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 5px solid var(--dourado);
+  border-radius: 20px;
+  margin: 0 auto 22px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
 
     .season-champion-name {
       color: var(--dourado-claro);
@@ -831,10 +833,10 @@
         padding: 25px 16px;
       }
 
-      .season-champion-photo {
-        width: 140px;
-        height: 140px;
-      }
+     .season-champion-photo {
+  max-width: 100%;
+  aspect-ratio: 4 / 3;
+}
 
       .season-text {
         font-size: 0.98rem;
@@ -900,7 +902,7 @@
 
       <div class="season-champion-card">
         <img
-          src="https://github.com/pokerdequinta/fotos/blob/main/sergiocampeao4etapa.jpg?raw=true"
+          src="https://github.com/pokerdequinta/fotos/blob/main/sergiocampeao2026.jpg?raw=true"
           alt="Sergio, campeão da temporada 2026"
           class="season-champion-photo"
         >
